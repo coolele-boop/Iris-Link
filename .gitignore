@@ -1,0 +1,22 @@
+# 忽略隐私文件
+.env
+relay/.env
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 编译生成的固件文件
+build/
+*.bin
+*.elf
+*.map
+
+# 操作系统残留
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
